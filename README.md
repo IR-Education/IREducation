@@ -8,7 +8,7 @@ By developing print and interactive resources together, we connect clear explana
 
 ## Publishing programme
 
-Isaac Chit Hang Teng is the author of IREducation's *Advanced Statistics for Edexcel A-Level* editions, published in May 2026, and the *Further Mathematics for CCEA A-Level* series. IREducation Inc. is the publisher of record for both. The first two CCEA volumes, *Statistics* and *Discrete and Decision Mathematics*, are scheduled for publication on 1 December 2026. The remaining five volumes are expected in 2027. The series covers the full Pure Mathematics course and every optional pathway.
+Isaac Chit Hang Teng is the author of IREducation's *Advanced Statistics for Edexcel A-Level* editions, published in May 2026, and the *Further Mathematics for CCEA A-Level* series. IREducation Inc. is the publisher of record for both. The first two CCEA volumes, *Statistics* and *Discrete and Decision Mathematics*, were published on 1 December 2026. The remaining five volumes are expected in 2027. The series covers the full Pure Mathematics course and every optional pathway.
 
 ## IR-Tutor
 

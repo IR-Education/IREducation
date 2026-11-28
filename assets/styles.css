@@ -350,7 +350,7 @@ section .button.secondary {
   box-shadow: 0 26px 60px rgba(18, 36, 58, 0.2);
 }
 
-/* Cover switcher for the CCEA titles in development */
+/* Cover switcher for the CCEA titles */
 .book-carousel {
   min-width: 0;
 }
